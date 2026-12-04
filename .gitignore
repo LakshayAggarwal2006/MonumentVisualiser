@@ -11,7 +11,10 @@
 
 # IDE files
 .vs/
-.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
 
 # Visual Studio generated files
 *.csproj
@@ -22,7 +25,3 @@
 *.pidb
 *.booproj
 *.svclog
-
-# OS files
-.DS_Store
-Thumbs.db
